@@ -1,0 +1,88 @@
+.jamb{max-width:1250px}.jamb h1 small{font-size:13px;color:#64748b}.jamb-panel{background:#fff;border:1px solid #dce3e6;border-radius:12px;padding:20px;margin:18px 0;overflow:auto}.jamb-stats{display:flex;gap:15px;flex-wrap:wrap;margin-bottom:16px}.jamb-stats>div{flex:1;min-width:150px;background:#f1f5f5;padding:16px;border-radius:8px}.jamb-stats strong{display:block;font-size:23px;color:#254c45;margin-top:8px}.jamb .button-primary{background:#254c45;border-color:#254c45}.jamb td{vertical-align:middle;overflow-wrap:anywhere}.jamb td .button{margin:2px}.jamb #jamb-status{white-space:pre-wrap}
+
+.jamb-language{background:#fff;border-left:4px solid #254c45;padding:12px 16px;margin:12px 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.jamb-language span{color:#646970}.jamb-about-hero{background:#254c45;color:#fff}.jamb-about-hero h2{color:#fff;font-size:23px}.jamb-about-hero p{font-size:15px}
+
+.jamb-dialog{border:0;border-radius:12px;padding:0;width:min(640px,calc(100vw - 32px));max-width:640px;max-height:calc(100vh - 40px);overflow:auto;box-shadow:0 12px 50px #12282445;background:#fff;color:#1d2327}
+.jamb-dialog::backdrop{background:rgba(13,29,30,.68)}
+.jamb-dialog-head{background:#234b46;color:#fff;padding:22px 24px}
+.jamb-dialog-head h2{color:#fff;font-size:21px;margin:0}
+.jamb-dialog-head p{margin:8px 0 0;overflow-wrap:anywhere;color:#dcece9}
+.jamb-dialog-body{padding:20px 24px}
+.jamb-dialog-body p{margin:0 0 14px}
+.jamb-dialog-body ol{margin:0 0 16px 21px}
+.jamb-dialog-body li{margin:0 0 12px}
+.jamb-dialog-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:8px;padding:14px 24px;border-top:1px solid #e1e7e5;background:#f8faf9}
+#jamb-progress-bar{width:100%;height:15px;accent-color:#287468;margin-bottom:16px}
+.jamb-progress-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:0 0 16px}
+.jamb-progress-metrics>span{display:flex;flex-direction:column;gap:5px;padding:12px;background:#edf4f2;border-radius:6px;min-width:0;overflow-wrap:anywhere}
+.jamb-progress-metrics strong{font-size:11px;color:#46605b}
+.jamb-progress-metrics span span{font-size:16px;font-weight:600;color:#254d46}
+@media(max-width:480px){.jamb-progress-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+#jamb-restore-bar{width:100%;height:15px;accent-color:#287468;margin-bottom:12px}
+.jamb-dialog [hidden]{display:none!important}
+
+/* Free dashboard: shared sage palette, native WordPress navigation and real status. */
+.jamb-dashboard{--jamb-ink:#19392e;--jamb-green:#285c49;--jamb-sage:#dce7dc;--jamb-border:#cdd8cd;--jamb-paper:#fbfaf7;max-width:1600px;color:#21352a;padding:14px 0 0}
+.jamb-dashboard .jamb-brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:23px;line-height:1.35;font-weight:650;color:var(--jamb-ink);padding:4px 0 18px}
+.jamb-dashboard .jamb-brand .dashicons{background:#dce9df;color:var(--jamb-green);font-size:28px;width:42px;height:42px;display:grid;place-items:center;border-radius:12px}
+.jamb-brand small{border-left:1px solid #aebcaf;padding-left:13px;font-size:13px;letter-spacing:.01em;color:#52655b;font-weight:400}
+.jamb-page-head{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:19px}
+.jamb-page-head h1{font-size:29px;font-weight:650;line-height:1.3;color:var(--jamb-ink);padding:0}
+.jamb-page-head p{margin:4px 0 0;font-size:15px;color:#4e6258}
+.jamb-dashboard .jamb-language{border:1px solid var(--jamb-border);background:var(--jamb-paper);border-radius:8px;margin:0;padding:8px 10px}
+.jamb-dashboard .jamb-language span{font-size:11px}
+.jamb-dashboard .jamb-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-bottom:17px}
+.jamb-dashboard .jamb-stats>div{display:flex;align-items:center;gap:17px;border-radius:11px;background:var(--jamb-paper);border:1px solid var(--jamb-border);padding:16px 18px;min-width:0;font-size:13px;color:#354b3f}
+.jamb-dashboard .jamb-stat-icon{display:grid;place-items:center;flex:0 0 54px;width:54px;height:54px;background:#e6eee5;color:var(--jamb-green);border-radius:10px;font-size:30px}
+.jamb-dashboard .jamb-stats>div>span:last-child{border-left:1px solid #cdd8cd;padding-left:15px;min-width:0}
+.jamb-dashboard .jamb-stats strong{font-size:clamp(18px,2vw,27px);line-height:1.3;letter-spacing:-.03em;color:var(--jamb-ink);margin-top:5px;overflow-wrap:anywhere}
+.jamb-grid{display:grid;gap:16px;align-items:stretch}
+.jamb-grid-top{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+.jamb-grid-bottom{grid-template-columns:repeat(2,minmax(0,1fr))}
+.jamb-dashboard .jamb-card{border:1px solid var(--jamb-border);border-radius:11px;padding:0;margin:0 0 17px;background:var(--jamb-paper);min-width:0;overflow:hidden}
+.jamb-dashboard .jamb-card h2{display:flex;align-items:center;gap:10px;margin:0;padding:11px 16px;background:var(--jamb-sage);font-size:18px;font-weight:650;color:var(--jamb-ink);line-height:1.35;border-bottom:1px solid var(--jamb-border)}
+.jamb-dashboard .jamb-card h2 .dashicons{font-size:22px;width:23px;height:23px;color:#285642}
+.jamb-card-body{padding:15px 17px}
+.jamb-card-body p{margin:0 0 13px;font-size:13px;line-height:1.6}
+.jamb-actions{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.jamb-dashboard .button{display:inline-flex;align-items:center;justify-content:center;gap:5px;border-color:#aebfb2;color:#234737;border-radius:6px;min-height:34px;background:#fbfaf7}
+.jamb-dashboard .button:hover:not(:disabled){background:#e8f0e7;border-color:#698e77;color:#1f4634}
+.jamb-dashboard .button-primary{background:var(--jamb-green);border-color:var(--jamb-green);color:#fff;font-weight:600}
+.jamb-dashboard .button-primary:hover:not(:disabled){background:#214b3b;color:white;border-color:#214b3b}
+/* Center Dashicons independently of the WordPress button baseline. */
+.wp-core-ui .jamb-dashboard .button .dashicons,.jamb-dashboard .button .dashicons{display:inline-flex;align-items:center;justify-content:center;align-self:center;flex:0 0 16px;font-size:16px;width:16px;height:16px;min-width:16px;line-height:1;margin:0;padding:0;vertical-align:middle;float:none;position:static;transform:none}
+.wp-core-ui .jamb-dashboard .button .dashicons:before,.jamb-dashboard .button .dashicons:before{display:block;line-height:1;margin:0;padding:0;position:static;vertical-align:middle;transform:none}
+.jamb-dashboard .jamb-card h2 .dashicons,.jamb-dashboard .jamb-diagnostics .dashicons,.jamb-dashboard .jamb-brand .dashicons{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;line-height:1;align-self:center}
+.jamb-dashboard .jamb-stat-icon:before,.jamb-dashboard .jamb-card h2 .dashicons:before,.jamb-dashboard .jamb-diagnostics .dashicons:before,.jamb-dashboard .jamb-brand .dashicons:before{display:block;line-height:1}
+.jamb-dashboard .button:focus-visible{outline:2px solid #1555a5;outline-offset:2px}
+.jamb-dashboard #jamb-status{margin:10px 0 0;overflow-wrap:anywhere}
+.jamb-dashboard #jamb-status:empty{display:none}
+.jamb-diagnostics{padding-top:4px;padding-bottom:4px}
+.jamb-diagnostics>div{display:grid;grid-template-columns:23px minmax(0,1fr) auto;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #e0e6dd;min-height:27px}
+.jamb-diagnostics>div:last-child{border-bottom:0}
+.jamb-diagnostics .dashicons{color:var(--jamb-green)}
+.jamb-diagnostics strong{font-size:13px;font-weight:600}
+.jamb-diagnostics>div>span:last-child{text-align:right;font-size:12px;max-width:235px;overflow-wrap:anywhere}
+.jamb-chip{padding:4px 9px;border-radius:7px;white-space:normal;text-align:center!important}
+.jamb-ok{background:#dcebd7;color:#235233}
+.jamb-warn{background:#f3e7d0;color:#785323}
+.jamb-table-scroll{overflow:auto}
+.jamb-dashboard table.widefat{border:0;box-shadow:none;background:var(--jamb-paper);min-width:790px}
+.jamb-dashboard table th{background:#edf1e9;color:#203e30;font-weight:600;padding:11px 12px;border-bottom:1px solid var(--jamb-border);white-space:nowrap}
+.jamb-dashboard table td{padding:10px 12px;border-bottom:1px solid #e0e6dd;vertical-align:middle}
+.jamb-dashboard table tr:last-child td{border-bottom:0}
+.jamb-dashboard table td:first-child .dashicons{font-size:16px;width:16px;height:16px;margin-right:6px;color:#386553;vertical-align:middle}
+.jamb-dashboard table td:last-child{min-width:350px}
+.jamb-dashboard table td:nth-child(2),.jamb-dashboard table td:nth-child(3){white-space:nowrap}
+.jamb-dashboard table.striped>tbody>:nth-child(odd){background:#f4f6f1}
+.jamb-dashboard table td .button{font-size:12px;min-height:30px;padding:0 7px;margin:2px 2px 2px 0}
+.jamb-dashboard table td.jamb-integrity{color:#7a5424;font-weight:550}
+.jamb-dashboard table td.jamb-integrity-ok{color:#285c38;background:#e5efdf;font-weight:650}
+.jamb-dashboard .jamb-empty{text-align:center;padding:24px;color:#4e655a}
+.jamb-dashboard #jamb-import{padding:5px 16px}
+.jamb-notes{color:#4b5e53;font-size:12px;padding:2px 0}
+.jamb-notes p{margin:5px 0}
+.jamb-footer{border-top:1px solid #d5ded3;padding:13px 0;color:#4b5e53;font-size:12px}
+@media(max-width:1050px){.jamb-grid-top,.jamb-grid-bottom{grid-template-columns:1fr}.jamb-dashboard .jamb-stats>div{gap:9px;padding:12px}.jamb-dashboard .jamb-stat-icon{flex-basis:40px;width:40px;height:40px;font-size:23px}}
+@media(max-width:700px){.jamb-dashboard .jamb-stats{grid-template-columns:1fr}.jamb-dashboard .jamb-brand{font-size:19px}.jamb-brand small{border:0;padding-left:0}.jamb-diagnostics>div{grid-template-columns:23px minmax(0,1fr);gap:8px}.jamb-diagnostics>div>span:last-child{grid-column:2;justify-self:start;text-align:left}.jamb-page-head h1{font-size:25px}}
